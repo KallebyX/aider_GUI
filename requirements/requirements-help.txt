@@ -312,7 +312,7 @@ typing-inspection==0.4.0
     # via
     #   -c requirements/common-constraints.txt
     #   pydantic
-urllib3==2.4.0
+urllib3==2.8.1
     # via
     #   -c requirements/common-constraints.txt
     #   requests

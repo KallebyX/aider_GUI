@@ -299,7 +299,7 @@ proto-plus==1.26.1
     #   -c requirements/common-constraints.txt
     #   google-ai-generativelanguage
     #   google-api-core
-protobuf==5.29.4
+protobuf==5.29.6
     # via
     #   -c requirements/common-constraints.txt
     #   google-ai-generativelanguage
@@ -502,7 +502,7 @@ uritemplate==4.1.1
     # via
     #   -c requirements/common-constraints.txt
     #   google-api-python-client
-urllib3==2.4.0
+urllib3==2.8.1
     # via
     #   -c requirements/common-constraints.txt
     #   mixpanel

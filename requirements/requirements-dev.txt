@@ -200,7 +200,7 @@ proto-plus==1.26.1
     # via
     #   -c requirements/common-constraints.txt
     #   google-api-core
-protobuf==5.29.4
+protobuf==5.29.6
     # via
     #   -c requirements/common-constraints.txt
     #   google-api-core
@@ -293,7 +293,7 @@ tzdata==2025.2
     # via
     #   -c requirements/common-constraints.txt
     #   pandas
-urllib3==2.4.0
+urllib3==2.8.1
     # via
     #   -c requirements/common-constraints.txt
     #   requests
